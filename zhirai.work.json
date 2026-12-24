@@ -1,0 +1,107 @@
+{
+  "schema": "zhirai.work/1",
+  "slug": "website-qc-deployment-tool",
+  "order": 2,
+  "name": {
+    "zh": "网站质检与部署工具",
+    "en": "Website QC & Deployment Tool"
+  },
+  "category": {
+    "zh": "工具",
+    "en": "Tool"
+  },
+  "version": "",
+  "status": "maintained",
+  "license": "MIT",
+  "tagline": {
+    "zh": "企业站的质检与部署记录，源码暂未公开。",
+    "en": "QC checklists and deployment notes for client websites; source is not published."
+  },
+  "intro": {
+    "zh": [
+      "这个仓库目前只保留了前端质检、Directus 部署相关的说明和发布记录，源码内容没有公开。",
+      "所以这里没有安装命令可给：能看的只有说明和发布历史。"
+    ],
+    "en": [
+      "This repository keeps the frontend QC checklist and Directus deployment notes used for studio website work.",
+      "No source code or installation package is published, so there are no install steps here."
+    ]
+  },
+  "features": {
+    "zh": [],
+    "en": [
+      "32-item launch checklist covering desktop, mobile and accessibility",
+      "Deployment runbook with a rollback confirmation step",
+      "Release note template: version, changes, owner"
+    ]
+  },
+  "requirements": {
+    "zh": [
+      [
+        "仓库内容",
+        "说明与发布记录，不含源码"
+      ],
+      [
+        "安装方式",
+        "暂无公开安装包"
+      ]
+    ],
+    "en": [
+      [
+        "Repository contents",
+        "Notes and release history only, no source"
+      ],
+      [
+        "Installation",
+        "No public package yet"
+      ]
+    ]
+  },
+  "install": {
+    "zh": [],
+    "en": []
+  },
+  "faq": {
+    "zh": [
+      {
+        "q": "为什么没有安装步骤和源码？",
+        "a": "仓库里目前没有公开源码，只有说明和发布记录。等作者放出代码或者看 release 历史。"
+      }
+    ],
+    "en": [
+      {
+        "q": "Why is there no source or install step?",
+        "a": "The code is not published. The repository only carries the checklists and the release history; watch the releases for updates."
+      }
+    ]
+  },
+  "updates": [
+    {
+      "date": "2026-12-18",
+      "version": "",
+      "title": "上线检查清单扩到 32 项",
+      "items": [
+        "补了移动端与无障碍检查",
+        "部署步骤加了回滚确认"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "version": "",
+      "title": "补发布记录模板",
+      "items": [
+        "每次发布记版本、变更点和负责人"
+      ]
+    }
+  ],
+  "media": {
+    "cover": "",
+    "screenshots": []
+  },
+  "links": {
+    "repo": "https://github.com/zhirai-tech/website-qc-deployment-tool",
+    "site": "https://zhirai.cloud/#work/website-qc-deployment-tool",
+    "releases": "https://github.com/zhirai-tech/website-qc-deployment-tool/releases"
+  },
+  "updatedAt": "2026-12-18"
+}
